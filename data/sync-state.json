@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lastError": null,
+  "lastError": {
+    "at": "2026-11-20T08:28:21.791Z",
+    "message": "TED API 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
   "lastRunAt": "2026-11-15T07:47:52.408Z",
   "lastRunSummary": {
     "dateKey": "2026-11-15",
