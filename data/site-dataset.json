@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T08:28:22.895Z",
+  "generatedAt": "2026-11-22T07:57:39.192Z",
   "notices": [
     {
       "id": "273041-2026",
@@ -2692963,8 +2692963,20 @@
     }
   ],
   "archive": {
-    "dateCount": 85,
+    "dateCount": 87,
     "days": [
+      {
+        "dateKey": "2026-11-22",
+        "noticeCount": 0,
+        "syncMode": "snapshot",
+        "updatedAt": "2026-11-22T07:57:37.783Z"
+      },
+      {
+        "dateKey": "2026-11-21",
+        "noticeCount": 0,
+        "syncMode": "complete",
+        "updatedAt": "2026-11-22T07:57:35.832Z"
+      },
       {
         "dateKey": "2026-11-15",
         "noticeCount": 0,
@@ -2693477,7 +2693489,7 @@
       }
     ],
     "fromDate": "2026-04-21",
-    "toDate": "2026-11-15"
+    "toDate": "2026-11-22"
   },
   "summary": {
     "archiveCount": 84155,
@@ -2693593,22 +2693605,19 @@
   "sync": {
     "currentSyncDate": null,
     "inProgress": false,
-    "lastError": {
-      "at": "2026-11-20T08:28:21.791Z",
-      "message": "TED API 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
-    },
-    "lastRunAt": "2026-11-15T07:47:52.408Z",
+    "lastError": null,
+    "lastRunAt": "2026-11-22T07:57:37.783Z",
     "lastRunSummary": {
-      "dateKey": "2026-11-15",
+      "dateKey": "2026-11-22",
       "noticeCount": 0,
       "reason": "scheduled-snapshot",
       "syncMode": "snapshot",
       "totalMatches": 0
     },
-    "lastSuccessfulSyncDate": "2026-11-15",
+    "lastSuccessfulSyncDate": "2026-11-22",
     "nextRunAt": null,
     "oldestStoredDate": "2026-04-21",
-    "newestStoredDate": "2026-11-15",
+    "newestStoredDate": "2026-11-22",
     "archiveDirectory": "/home/runner/work/test/test/data/bandi-europei-giornalieri",
     "archiveDirectoryLabel": "data/bandi-europei-giornalieri",
     "storedNoticeCount": 84155,
@@ -2693617,8 +2693626,24 @@
       "minute": 15,
       "timezone": "ora locale del server"
     },
-    "storedDateCount": 85,
+    "storedDateCount": 87,
     "storedDates": [
+      {
+        "dateKey": "2026-11-22",
+        "noticeCount": 0,
+        "schemaVersion": 3,
+        "syncMode": "snapshot",
+        "totalMatches": 0,
+        "updatedAt": "2026-11-22T07:57:37.783Z"
+      },
+      {
+        "dateKey": "2026-11-21",
+        "noticeCount": 0,
+        "schemaVersion": 3,
+        "syncMode": "complete",
+        "totalMatches": 0,
+        "updatedAt": "2026-11-22T07:57:35.832Z"
+      },
       {
         "dateKey": "2026-11-15",
         "noticeCount": 0,
@@ -2694300,9 +2694325,9 @@
         "updatedAt": "2026-04-24T17:07:41.203Z"
       }
     ],
-    "serverTime": "2026-11-20T08:28:22.895Z",
-    "lastStaticBuildAt": "2026-11-20T08:28:22.906Z",
+    "serverTime": "2026-11-22T07:57:39.192Z",
+    "lastStaticBuildAt": "2026-11-22T07:57:39.210Z",
     "mode": "github-pages",
-    "syncFailed": true
+    "syncFailed": false
   }
 }

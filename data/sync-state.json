@@ -1,18 +1,15 @@
 {
   "version": 1,
-  "lastError": {
-    "at": "2026-11-20T08:28:21.791Z",
-    "message": "TED API 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
-  },
-  "lastRunAt": "2026-11-15T07:47:52.408Z",
+  "lastError": null,
+  "lastRunAt": "2026-11-22T07:57:37.783Z",
   "lastRunSummary": {
-    "dateKey": "2026-11-15",
+    "dateKey": "2026-11-22",
     "noticeCount": 0,
     "reason": "scheduled-snapshot",
     "syncMode": "snapshot",
     "totalMatches": 0
   },
-  "lastSuccessfulSyncDate": "2026-11-15",
+  "lastSuccessfulSyncDate": "2026-11-22",
   "nextScheduledRunAt": null,
   "days": {
     "2026-04-21": {
@@ -609,6 +606,20 @@
       "syncMode": "snapshot",
       "totalMatches": 0,
       "updatedAt": "2026-11-15T07:47:52.408Z"
+    },
+    "2026-11-21": {
+      "noticeCount": 0,
+      "schemaVersion": 3,
+      "syncMode": "complete",
+      "totalMatches": 0,
+      "updatedAt": "2026-11-22T07:57:35.832Z"
+    },
+    "2026-11-22": {
+      "noticeCount": 0,
+      "schemaVersion": 3,
+      "syncMode": "snapshot",
+      "totalMatches": 0,
+      "updatedAt": "2026-11-22T07:57:37.783Z"
     }
   }
 }
