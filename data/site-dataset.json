@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:40:58.542Z",
+  "generatedAt": "2026-12-06T08:48:31.099Z",
   "notices": [
     {
       "id": "273041-2026",
@@ -2692963,8 +2692963,20 @@
     }
   ],
   "archive": {
-    "dateCount": 89,
+    "dateCount": 91,
     "days": [
+      {
+        "dateKey": "2026-12-06",
+        "noticeCount": 0,
+        "syncMode": "snapshot",
+        "updatedAt": "2026-12-06T08:48:29.920Z"
+      },
+      {
+        "dateKey": "2026-12-05",
+        "noticeCount": 0,
+        "syncMode": "complete",
+        "updatedAt": "2026-12-06T08:48:29.792Z"
+      },
       {
         "dateKey": "2026-11-29",
         "noticeCount": 0,
@@ -2693501,7 +2693513,7 @@
       }
     ],
     "fromDate": "2026-04-21",
-    "toDate": "2026-11-29"
+    "toDate": "2026-12-06"
   },
   "summary": {
     "archiveCount": 84155,
@@ -2693618,18 +2693630,18 @@
     "currentSyncDate": null,
     "inProgress": false,
     "lastError": null,
-    "lastRunAt": "2026-11-29T08:40:57.439Z",
+    "lastRunAt": "2026-12-06T08:48:29.920Z",
     "lastRunSummary": {
-      "dateKey": "2026-11-29",
+      "dateKey": "2026-12-06",
       "noticeCount": 0,
       "reason": "scheduled-snapshot",
       "syncMode": "snapshot",
       "totalMatches": 0
     },
-    "lastSuccessfulSyncDate": "2026-11-29",
+    "lastSuccessfulSyncDate": "2026-12-06",
     "nextRunAt": null,
     "oldestStoredDate": "2026-04-21",
-    "newestStoredDate": "2026-11-29",
+    "newestStoredDate": "2026-12-06",
     "archiveDirectory": "/home/runner/work/test/test/data/bandi-europei-giornalieri",
     "archiveDirectoryLabel": "data/bandi-europei-giornalieri",
     "storedNoticeCount": 84155,
@@ -2693638,8 +2693650,24 @@
       "minute": 15,
       "timezone": "ora locale del server"
     },
-    "storedDateCount": 89,
+    "storedDateCount": 91,
     "storedDates": [
+      {
+        "dateKey": "2026-12-06",
+        "noticeCount": 0,
+        "schemaVersion": 3,
+        "syncMode": "snapshot",
+        "totalMatches": 0,
+        "updatedAt": "2026-12-06T08:48:29.920Z"
+      },
+      {
+        "dateKey": "2026-12-05",
+        "noticeCount": 0,
+        "schemaVersion": 3,
+        "syncMode": "complete",
+        "totalMatches": 0,
+        "updatedAt": "2026-12-06T08:48:29.792Z"
+      },
       {
         "dateKey": "2026-11-29",
         "noticeCount": 0,
@@ -2694353,8 +2694381,8 @@
         "updatedAt": "2026-04-24T17:07:41.203Z"
       }
     ],
-    "serverTime": "2026-11-29T08:40:58.542Z",
-    "lastStaticBuildAt": "2026-11-29T08:40:58.555Z",
+    "serverTime": "2026-12-06T08:48:31.099Z",
+    "lastStaticBuildAt": "2026-12-06T08:48:31.112Z",
     "mode": "github-pages",
     "syncFailed": false
   }
