@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastError": null,
-  "lastRunAt": "2026-12-06T08:48:29.920Z",
+  "lastRunAt": "2026-12-13T14:22:19.940Z",
   "lastRunSummary": {
-    "dateKey": "2026-12-06",
+    "dateKey": "2026-12-13",
     "noticeCount": 0,
     "reason": "scheduled-snapshot",
     "syncMode": "snapshot",
     "totalMatches": 0
   },
-  "lastSuccessfulSyncDate": "2026-12-06",
+  "lastSuccessfulSyncDate": "2026-12-13",
   "nextScheduledRunAt": null,
   "days": {
     "2026-04-21": {
@@ -648,6 +648,20 @@
       "syncMode": "snapshot",
       "totalMatches": 0,
       "updatedAt": "2026-12-06T08:48:29.920Z"
+    },
+    "2026-12-12": {
+      "noticeCount": 0,
+      "schemaVersion": 3,
+      "syncMode": "complete",
+      "totalMatches": 0,
+      "updatedAt": "2026-12-13T14:22:19.699Z"
+    },
+    "2026-12-13": {
+      "noticeCount": 0,
+      "schemaVersion": 3,
+      "syncMode": "snapshot",
+      "totalMatches": 0,
+      "updatedAt": "2026-12-13T14:22:19.940Z"
     }
   }
 }
