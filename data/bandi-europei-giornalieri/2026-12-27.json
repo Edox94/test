@@ -2,12 +2,12 @@
   "dateKey": "2026-12-27",
   "notices": [],
   "totalMatches": 0,
-  "updatedAt": "2026-12-27T07:06:01.610Z",
+  "updatedAt": "2026-12-28T07:59:54.693Z",
   "meta": {
     "geocodedFreshCount": 0,
     "queryDate": "2026-12-27",
     "schemaVersion": 3,
-    "syncMode": "snapshot",
+    "syncMode": "complete",
     "totalPages": 1
   }
 }

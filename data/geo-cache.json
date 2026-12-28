@@ -2558,5 +2558,45 @@
     "lat": 51.3096424,
     "lng": 17.062596,
     "source": "city"
+  },
+  "oise|FRA": {
+    "lat": 49.4120546,
+    "lng": 2.4064878,
+    "source": "city"
+  },
+  "bad oeynhausen|DEU": {
+    "lat": 52.2014399,
+    "lng": 8.7981244,
+    "source": "city"
+  },
+  "la ferté-bernard|FRA": {
+    "lat": 48.1860576,
+    "lng": 0.6554511,
+    "source": "city"
+  },
+  "βολος|GRC": {
+    "lat": 39.3624833,
+    "lng": 22.9401864,
+    "source": "city"
+  },
+  "san vito al tagliamento (pn)|ITA": {
+    "lat": 45.9198052,
+    "lng": 12.8518931,
+    "source": "city"
+  },
+  "zawiercie|POL": {
+    "lat": 50.4844179,
+    "lng": 19.4333887,
+    "source": "city"
+  },
+  "limoges|FRA": {
+    "lat": 45.8354243,
+    "lng": 1.2644847,
+    "source": "city"
+  },
+  "união das freguesias de beja (santiago maior e são joão baptista)|PRT": {
+    "lat": 38.0142056,
+    "lng": -7.9037483,
+    "source": "city"
   }
 }
